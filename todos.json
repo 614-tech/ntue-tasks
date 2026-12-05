@@ -1,19 +1,7 @@
 {
-  "updated_at": "2026-12-04 20:31",
+  "updated_at": "2026-12-05 13:40",
   "month": 12,
   "todos": [
-    {
-      "task_id": "t05",
-      "task_name": "暑假轉學考",
-      "cat": "A",
-      "action": "[通知] 您有新待辦公文1150023474，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-11-30",
-      "persons": [
-        "趙沛滋"
-      ],
-      "source": "email",
-      "done": false
-    },
     {
       "task_id": "t40",
       "task_name": "各類工作報告",
@@ -35,6 +23,18 @@
       "deadline": "2026-12-04",
       "persons": [
         "劉育志"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "t05",
+      "task_name": "暑假轉學考",
+      "cat": "A",
+      "action": "[通知] 您有新待辦公文1150023474，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-08",
+      "persons": [
+        "趙沛滋"
       ],
       "source": "email",
       "done": false
@@ -81,18 +81,6 @@
   ],
   "schedule": [
     {
-      "task_id": "t05",
-      "task_name": "暑假轉學考",
-      "cat": "A",
-      "action": "[通知] 您有新待辦公文1150023474，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-11-30",
-      "persons": [
-        "趙沛滋"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
       "task_id": "t40",
       "task_name": "各類工作報告",
       "cat": "J",
@@ -113,6 +101,18 @@
       "deadline": "2026-12-04",
       "persons": [
         "劉育志"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "t05",
+      "task_name": "暑假轉學考",
+      "cat": "A",
+      "action": "[通知] 您有新待辦公文1150023474，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-08",
+      "persons": [
+        "趙沛滋"
       ],
       "source": "email",
       "done": false
