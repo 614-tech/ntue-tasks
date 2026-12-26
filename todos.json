@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:15",
+  "updated_at": "2026-12-26 12:13",
   "month": 12,
   "todos": [
     {
@@ -11,19 +11,6 @@
       "persons": [
         "劉育志",
         "張禧恕"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "t17",
-      "task_name": "身障甄試試務（北四區）",
-      "cat": "E",
-      "action": "[通知] 您有新待辦公文1150024297，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-21",
-      "persons": [
-        "趙沛滋",
-        "劉玉萍"
       ],
       "source": "email",
       "done": false
@@ -48,18 +35,6 @@
       "deadline": "2026-12-22",
       "persons": [
         "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "t05",
-      "task_name": "暑假轉學考",
-      "cat": "A",
-      "action": "[通知] 您有新待辦公文1150024328，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-22",
-      "persons": [
-        "趙沛滋"
       ],
       "source": "email",
       "done": false
@@ -117,6 +92,18 @@
       "done": false
     },
     {
+      "task_id": "t05",
+      "task_name": "暑假轉學考",
+      "cat": "A",
+      "action": "[通知] 您有新待辦公文1150024328，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-28",
+      "persons": [
+        "趙沛滋"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
       "task_id": "email_misc",
       "task_name": "(12月28日中午前回覆) 敬請協助遠見",
       "cat": "J",
@@ -136,6 +123,19 @@
       "deadline": "2026-12-29",
       "persons": [
         "劉育志"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "t17",
+      "task_name": "身障甄試試務（北四區）",
+      "cat": "E",
+      "action": "[通知] 您有新待辦公文1150024297，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-30",
+      "persons": [
+        "趙沛滋",
+        "劉玉萍"
       ],
       "source": "email",
       "done": false
@@ -156,19 +156,6 @@
       "done": false
     },
     {
-      "task_id": "t17",
-      "task_name": "身障甄試試務（北四區）",
-      "cat": "E",
-      "action": "[通知] 您有新待辦公文1150024297，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-21",
-      "persons": [
-        "趙沛滋",
-        "劉玉萍"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
       "task_id": "email_misc",
       "task_name": "【請於12月21日前送人事室】新竹市廢水",
       "cat": "J",
@@ -188,18 +175,6 @@
       "deadline": "2026-12-22",
       "persons": [
         "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "t05",
-      "task_name": "暑假轉學考",
-      "cat": "A",
-      "action": "[通知] 您有新待辦公文1150024328，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-22",
-      "persons": [
-        "趙沛滋"
       ],
       "source": "email",
       "done": false
@@ -257,6 +232,18 @@
       "done": false
     },
     {
+      "task_id": "t05",
+      "task_name": "暑假轉學考",
+      "cat": "A",
+      "action": "[通知] 您有新待辦公文1150024328，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-28",
+      "persons": [
+        "趙沛滋"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
       "task_id": "email_misc",
       "task_name": "(12月28日中午前回覆) 敬請協助遠見",
       "cat": "J",
@@ -276,6 +263,19 @@
       "deadline": "2026-12-29",
       "persons": [
         "劉育志"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "t17",
+      "task_name": "身障甄試試務（北四區）",
+      "cat": "E",
+      "action": "[通知] 您有新待辦公文1150024297，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-30",
+      "persons": [
+        "趙沛滋",
+        "劉玉萍"
       ],
       "source": "email",
       "done": false
