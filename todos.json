@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:20",
+  "updated_at": "2026-12-29 13:38",
   "month": 12,
   "todos": [
     {
@@ -28,28 +28,38 @@
       "done": false
     },
     {
-      "task_id": "t18",
-      "task_name": "招生專業化計畫",
-      "cat": "F",
-      "action": "教務處招生與宣傳組 通知 115年12月23日 承辦人:高佳嵐 分機:82227 受文者：本校各學系 主 旨：大學招生專業化發展計畫辦公室定於116年1月8日(",
+      "task_id": "t40",
+      "task_name": "各類工作報告",
+      "cat": "J",
+      "action": "您好： 招生組資料如附，請查收 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於 2",
       "deadline": "2026-12-23",
       "persons": [
         "劉育志",
-        "高佳嵐",
-        "張禧恕",
-        "王意涵"
+        "張禧恕"
       ],
       "source": "email",
       "done": false
     },
     {
-      "task_id": "t15",
-      "task_name": "僑港澳招生",
-      "cat": "D",
-      "action": "[通知] 您有新待辦公文1150024465，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "task_id": "t43",
+      "task_name": "中長程計畫",
+      "cat": "J",
+      "action": "招生組修正如p.2黃底紅字，請查收，謝謝 教務長室張溶玲 &lt;crl@mail.ntue.edu.tw&gt; 於 2026年12月28日週一 下午12:2",
       "deadline": "2026-12-28",
       "persons": [
-        "劉玉萍"
+        "劉育志"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "email_misc",
+      "task_name": "Re: (12月28日中午前回覆) 敬請",
+      "cat": "J",
+      "action": "招生組填報如第三頁，請查收，謝謝 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於",
+      "deadline": "2026-12-28",
+      "persons": [
+        "劉育志"
       ],
       "source": "email",
       "done": false
@@ -67,38 +77,16 @@
       "done": false
     },
     {
-      "task_id": "email_misc",
-      "task_name": "(12月28日中午前回覆) 敬請協助遠見",
-      "cat": "J",
-      "action": "組長好， 有關2027年遠見雜誌調查問卷如附檔(招生與宣傳組、課務組填覆)， 請協助填答後，於12月28日(星期一四)中午前回傳，俾利彙整。 溶玲",
-      "deadline": "2026-12-28",
+      "task_id": "t18",
+      "task_name": "招生專業化計畫",
+      "cat": "F",
+      "action": "教務處招生與宣傳組 通知 115年12月23日 承辦人:高佳嵐 分機:82227 受文者：本校各學系 主 旨：大學招生專業化發展計畫辦公室定於116年1月8日(",
+      "deadline": "2027-01-04",
       "persons": [
-        "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "email_misc",
-      "task_name": "[公文線上簽核系統通知]您有新待辦公文!",
-      "cat": "J",
-      "action": "[通知] 您有新待辦公文1150024219，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-29",
-      "persons": [
-        "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "t17",
-      "task_name": "身障甄試試務（北四區）",
-      "cat": "E",
-      "action": "[通知] 您有新待辦公文1150024297，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-30",
-      "persons": [
-        "趙沛滋",
-        "劉玉萍"
+        "劉育志",
+        "高佳嵐",
+        "張禧恕",
+        "王意涵"
       ],
       "source": "email",
       "done": false
@@ -131,28 +119,38 @@
       "done": false
     },
     {
-      "task_id": "t18",
-      "task_name": "招生專業化計畫",
-      "cat": "F",
-      "action": "教務處招生與宣傳組 通知 115年12月23日 承辦人:高佳嵐 分機:82227 受文者：本校各學系 主 旨：大學招生專業化發展計畫辦公室定於116年1月8日(",
+      "task_id": "t40",
+      "task_name": "各類工作報告",
+      "cat": "J",
+      "action": "您好： 招生組資料如附，請查收 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於 2",
       "deadline": "2026-12-23",
       "persons": [
         "劉育志",
-        "高佳嵐",
-        "張禧恕",
-        "王意涵"
+        "張禧恕"
       ],
       "source": "email",
       "done": false
     },
     {
-      "task_id": "t15",
-      "task_name": "僑港澳招生",
-      "cat": "D",
-      "action": "[通知] 您有新待辦公文1150024465，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "task_id": "t43",
+      "task_name": "中長程計畫",
+      "cat": "J",
+      "action": "招生組修正如p.2黃底紅字，請查收，謝謝 教務長室張溶玲 &lt;crl@mail.ntue.edu.tw&gt; 於 2026年12月28日週一 下午12:2",
       "deadline": "2026-12-28",
       "persons": [
-        "劉玉萍"
+        "劉育志"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "email_misc",
+      "task_name": "Re: (12月28日中午前回覆) 敬請",
+      "cat": "J",
+      "action": "招生組填報如第三頁，請查收，謝謝 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於",
+      "deadline": "2026-12-28",
+      "persons": [
+        "劉育志"
       ],
       "source": "email",
       "done": false
@@ -170,38 +168,16 @@
       "done": false
     },
     {
-      "task_id": "email_misc",
-      "task_name": "(12月28日中午前回覆) 敬請協助遠見",
-      "cat": "J",
-      "action": "組長好， 有關2027年遠見雜誌調查問卷如附檔(招生與宣傳組、課務組填覆)， 請協助填答後，於12月28日(星期一四)中午前回傳，俾利彙整。 溶玲",
-      "deadline": "2026-12-28",
+      "task_id": "t18",
+      "task_name": "招生專業化計畫",
+      "cat": "F",
+      "action": "教務處招生與宣傳組 通知 115年12月23日 承辦人:高佳嵐 分機:82227 受文者：本校各學系 主 旨：大學招生專業化發展計畫辦公室定於116年1月8日(",
+      "deadline": "2027-01-04",
       "persons": [
-        "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "email_misc",
-      "task_name": "[公文線上簽核系統通知]您有新待辦公文!",
-      "cat": "J",
-      "action": "[通知] 您有新待辦公文1150024219，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-29",
-      "persons": [
-        "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "t17",
-      "task_name": "身障甄試試務（北四區）",
-      "cat": "E",
-      "action": "[通知] 您有新待辦公文1150024297，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
-      "deadline": "2026-12-30",
-      "persons": [
-        "趙沛滋",
-        "劉玉萍"
+        "劉育志",
+        "高佳嵐",
+        "張禧恕",
+        "王意涵"
       ],
       "source": "email",
       "done": false
