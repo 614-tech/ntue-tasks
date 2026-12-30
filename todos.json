@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:38",
+  "updated_at": "2026-12-30 12:38",
   "month": 12,
   "todos": [
     {
@@ -23,19 +23,6 @@
       "deadline": "2026-12-21",
       "persons": [
         "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "t40",
-      "task_name": "各類工作報告",
-      "cat": "J",
-      "action": "您好： 招生組資料如附，請查收 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於 2",
-      "deadline": "2026-12-23",
-      "persons": [
-        "劉育志",
-        "張禧恕"
       ],
       "source": "email",
       "done": false
@@ -87,6 +74,18 @@
         "高佳嵐",
         "張禧恕",
         "王意涵"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "email_misc",
+      "task_name": "115-2國北教大「學士學分班與碩士學分",
+      "cat": "J",
+      "action": "各位師長、同學們好： 115-2國北教大學分班共計123門課開放申請中，歡迎系所轉發本訊息，提供未來系所潛在報考人士選修，預先取得學分，增加錄取機會。 【報名截",
+      "deadline": "2027-02-11",
+      "persons": [
+        "劉育志"
       ],
       "source": "email",
       "done": false
@@ -119,19 +118,6 @@
       "done": false
     },
     {
-      "task_id": "t40",
-      "task_name": "各類工作報告",
-      "cat": "J",
-      "action": "您好： 招生組資料如附，請查收 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於 2",
-      "deadline": "2026-12-23",
-      "persons": [
-        "劉育志",
-        "張禧恕"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
       "task_id": "t43",
       "task_name": "中長程計畫",
       "cat": "J",
@@ -178,6 +164,18 @@
         "高佳嵐",
         "張禧恕",
         "王意涵"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "email_misc",
+      "task_name": "115-2國北教大「學士學分班與碩士學分",
+      "cat": "J",
+      "action": "各位師長、同學們好： 115-2國北教大學分班共計123門課開放申請中，歡迎系所轉發本訊息，提供未來系所潛在報考人士選修，預先取得學分，增加錄取機會。 【報名截",
+      "deadline": "2027-02-11",
+      "persons": [
+        "劉育志"
       ],
       "source": "email",
       "done": false
