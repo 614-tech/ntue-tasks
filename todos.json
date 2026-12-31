@@ -1,32 +1,7 @@
 {
-  "updated_at": "2026-12-30 12:38",
+  "updated_at": "2026-12-31 12:43",
   "month": 12,
   "todos": [
-    {
-      "task_id": "t40",
-      "task_name": "各類工作報告",
-      "cat": "J",
-      "action": "您好： 招生組資料如附，請查收 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於 2",
-      "deadline": "2026-12-17",
-      "persons": [
-        "劉育志",
-        "張禧恕"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "email_misc",
-      "task_name": "【請於12月21日前送人事室】新竹市廢水",
-      "cat": "J",
-      "action": "人事室通知： 來函公告轉知全校教師知悉，請各相關系所協助推薦，本說明會採自由報名出席（12月9日中午12時截止）；另符合資格且有意願參與委員遴選之教師，請於11",
-      "deadline": "2026-12-21",
-      "persons": [
-        "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
     {
       "task_id": "t43",
       "task_name": "中長程計畫",
@@ -59,6 +34,18 @@
       "deadline": "2026-12-28",
       "persons": [
         "趙沛滋"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "t13",
+      "task_name": "碩博士班考試",
+      "cat": "C",
+      "action": "[通知] 您有新待辦公文1150120365，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-30",
+      "persons": [
+        "王于心"
       ],
       "source": "email",
       "done": false
@@ -93,31 +80,6 @@
   ],
   "schedule": [
     {
-      "task_id": "t40",
-      "task_name": "各類工作報告",
-      "cat": "J",
-      "action": "您好： 招生組資料如附，請查收 教務處Office of Academic Affairs &lt;study@mail.ntue.edu.tw&gt; 於 2",
-      "deadline": "2026-12-17",
-      "persons": [
-        "劉育志",
-        "張禧恕"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
-      "task_id": "email_misc",
-      "task_name": "【請於12月21日前送人事室】新竹市廢水",
-      "cat": "J",
-      "action": "人事室通知： 來函公告轉知全校教師知悉，請各相關系所協助推薦，本說明會採自由報名出席（12月9日中午12時截止）；另符合資格且有意願參與委員遴選之教師，請於11",
-      "deadline": "2026-12-21",
-      "persons": [
-        "劉育志"
-      ],
-      "source": "email",
-      "done": false
-    },
-    {
       "task_id": "t43",
       "task_name": "中長程計畫",
       "cat": "J",
@@ -149,6 +111,18 @@
       "deadline": "2026-12-28",
       "persons": [
         "趙沛滋"
+      ],
+      "source": "email",
+      "done": false
+    },
+    {
+      "task_id": "t13",
+      "task_name": "碩博士班考試",
+      "cat": "C",
+      "action": "[通知] 您有新待辦公文1150120365，請至公文線上簽核系統入口網辦理 承辦單位：招生與宣傳組 收創文號 收文日期 限辦日期 承辦人 案由 處理狀況 備註",
+      "deadline": "2026-12-30",
+      "persons": [
+        "王于心"
       ],
       "source": "email",
       "done": false
